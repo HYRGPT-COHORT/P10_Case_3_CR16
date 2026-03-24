@@ -1,0 +1,77 @@
+.owner-page {
+  min-height: calc(100vh - 120px);
+}
+
+.owner-page-content {
+  flex: 1;
+}
+
+.owner-form-wrapper {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.owner-form-card {
+  background-color: #171717;
+  border: 1px solid #353535;
+}
+
+.owner-page .card-dark:hover,
+.owner-form-card:hover {
+  transform: none;
+}
+
+.owner-form-label {
+  color: #d3d3d3;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.owner-form-control {
+  min-height: 42px;
+  background-color: #121212 !important;
+  border: 1px solid #474747 !important;
+  color: #ffffff !important;
+}
+
+.owner-form-control:focus {
+  border-color: #e50914 !important;
+  box-shadow: 0 0 0 0.2rem rgba(229, 9, 20, 0.18) !important;
+}
+
+textarea.owner-form-control {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.owner-form-select {
+  appearance: auto;
+  padding-right: 34px;
+}
+
+.owner-form-date {
+  color: #ffffff !important;
+}
+
+.owner-form-date::-webkit-calendar-picker-indicator {
+  filter: invert(1) brightness(1.2);
+  cursor: pointer;
+}
+
+/* Fix date input visibility */
+input[type="date"].owner-form-control,
+input[type="date"].owner-form-control::-webkit-outer-spin-button,
+input[type="date"].owner-form-control::-webkit-inner-spin-button {
+  color: #ffffff;
+}
+
+input[type="date"].owner-form-control::placeholder {
+  color: #cccccc;
+}
+
+@media (max-width: 767px) {
+  .owner-form-wrapper {
+    max-width: 100%;
+  }
+}

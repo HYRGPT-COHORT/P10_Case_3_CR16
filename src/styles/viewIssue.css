@@ -1,0 +1,110 @@
+/* ── ViewIssue page styles ── */
+
+.vi-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header strip */
+.vi-issue-id {
+  font-size: 0.78rem;
+  color: #888;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vi-summary {
+  color: #ffffff;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* Custom FEATURE badge – purple tint since Bootstrap doesn't have one */
+.vi-badge-feature {
+  background-color: #7b2fff;
+  color: #fff;
+  font-size: 0.75em;
+  font-weight: 600;
+  padding: 0.35em 0.6em;
+  border-radius: 0.375rem;
+}
+
+/* Description body */
+.vi-description {
+  color: #c9c9c9;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+}
+
+/* Tags */
+.vi-tag {
+  display: inline-block;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  color: #d0d0d0;
+  border-radius: 9999px;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+}
+
+/* Detail rows in right sidebar */
+.vi-detail-row {
+  display: flex;
+  flex-direction: column;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.vi-detail-row:last-child {
+  border-bottom: none;
+}
+
+.vi-detail-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.vi-detail-value {
+  font-size: 0.92rem;
+}
+
+/* Assignee avatar */
+.vi-assignee-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #444;
+}
+
+.vi-assignee-initial {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #2b2b2b;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #444;
+}
+
+/* Story point accent */
+.vi-story-point {
+  font-weight: 700;
+  color: #e50914;
+  font-size: 1rem;
+}
+
+@media (max-width: 991px) {
+  .vi-wrapper {
+    max-width: 100%;
+  }
+}
